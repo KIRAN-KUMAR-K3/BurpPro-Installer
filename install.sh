@@ -11,9 +11,10 @@ cd Burpsuite-Professional
 
 # Download Burpsuite Professional
 echo "Downloading Burpsuite Professional Latest..."
-version=2025
-url="https://portswigger-cdn.net/burp/releases/download?product=pro&type=Jar"
-axel "$url" -o "burpsuite_pro_v$version.jar"
+url="https://portswigger.net/burp/releases/download?product=pro&version=2025.7.4&type=Jar"
+axel "$url" -o "burpsuite_pro_v2025.7.4.jar"
+
+
 
 # Execute Key Generator
 echo "Starting Key loader.jar..."
